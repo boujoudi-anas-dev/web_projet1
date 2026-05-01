@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>PGF MARKET | Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"  font-size: 1.5rem; font-weight: 900;">PGF MARKET</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="buy.html">Vendre</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="payment.html">Paiement</a></li>
+            <li><a href="info.html">Support</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h1  style="font-size: 3rem; margin-bottom: 10px;">EFOOTBALL MARKET PRO</h1>
+       <h4><p style="color: #cdeb09;">Le store n°1 au Maroc pour vos comptes et coins.</p></h4> 
+        <div class="grid">
+            <div class="card" style="grid-column: 1 / -1; height: 300px; display: flex; align-items: center; justify-content: center; background: url('HERO_IMAGE_HERE') center/cover;">
+                <h2 style="color: rgb(232, 137, 11);">BIENVENUE CHEZ LE MAITRE DU GAMING</h2>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <section style="background: #0052ce; padding: 40px; margin-top: 50px; text-align: center; border-radius: 15px;">
+    <h2 style="color: white; margin-bottom: 20px;">Rejoignez la communauté PGF MARKET</h2>
+    <button onclick="openModal()" class="btn-create-acc">Créer un compte</button>
+</section>
+
+<div id="authModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times</span>
+        <h2 style="color: #0052ce;">Inscription</h2>
+        <input type="email" id="userEmail" placeholder="Votre adresse Gmail" required>
+        <input type="password" id="userPass" placeholder="Mot de passe (8+ caractères)" required>
+        <button class="btn-blue" onclick="processRegistration()">S'enregistrer</button>
+        <p id="feedback" style="margin-top: 15px; font-weight: bold;"></p>
+    </div>
+</div>
+</body>
+</html>

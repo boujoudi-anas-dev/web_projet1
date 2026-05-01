@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>PGF MARKET | Paiement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="buy.html">Vendre</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="payment.html">Paiement</a></li>
+            <li><a href="info.html">Support</a></li>
+        </ul>
+    </nav>
+    <div class="container" style="max-width: 600px;">
+        <div class="card">
+            <h2>MÉTHODES DE PAIEMENT</h2>
+            <div style="text-align: left; margin: 20px 0;">
+                <p>🏦 <strong>CIH BANK:</strong> 6846287211017400 / BOUJOUDI ANASS </p>
+                <p>📱 <strong>CASH PLUS:</strong> 0656623075</p>
+                <p>🌐 <strong>BINANCE (USDT)</strong></p>
+            </div>
+            <hr style="border: 0.5px solid #333; margin: 20px 0;">
+            <h3>ENVOYER LE REÇU</h3>
+            <label for="payment-type" style="color: white; display: block; margin-bottom: 10px;">Choisir le type de paiement :</label>
+<select id="payment-type" style="width: 100%; padding: 10px; margin-bottom: 15px; border-radius: 5px; background: #333; color: white;">
+    <option value="">-- Sélectionner --</option>
+    <option value="cih">CIH BANK</option>
+    <option value="cash">CASH PLUS</option>
+    <option value="binance">BINANCE</option>
+</select>
+            <input type="file" id="reçu" style="margin: 20px 0; color: #888;">
+            <button class="btn btn-blue" onclick="confirmUpload()">VÉRIFIEZ VOS INFORMATIONS AVANT D'ENVOYER
+
+            </button>
+        </div>
+    </div>
+    <a href="index.html" class="back-arrow">🏠</a>
+    <script src="script.js"></script>
+    <button type="button" onclick="marquerVendu()" style="width: 50%; padding: 15px; background-color: #0052ce; color: rgb(247, 6, 6); border: none; font-weight: bold; cursor: pointer; font-size: 2rem; margin-bottom: 60px; border-radius: 50px;">
+    CONFIRMER LE PAIEMENT
+    </button>
+</body>
+</html>
+
